@@ -1,0 +1,90 @@
+/*
+    Tulis selector CSS kamu di sini!
+
+    Quest 1:
+    1. nav → flex container, logo kiri dan nav-links di kanan
+    2. .logo → font besar + letter-spacing biar mirip design
+    3. .nav-links → flex, hilangkan bullet list-nya
+
+    Quest 2:
+    4. .hero → flex, teks di tengah layar, tinggi cukup besar
+    5. .hero → background gradient (putih → abu-abu), hint: linear-gradient
+    6. .hero-title → font super besar, huruf kapital
+
+    Quest 3:
+    7. .tentang → background putih, padding dalam
+    8. .tentang-content → flex, 2 kolom sejajar
+    9. .card → font tebal, line-height biar enak dibaca
+*/
+* {
+  font-family: "Iosevka Charon" !important;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.navbar {
+    max-width : 100%;
+    min-width : auto;
+    height : 120px;
+    background-color : #DDDDDD;
+    color : black;
+    display : flex;
+    justify-content : space-between;
+    align-items : center;
+    padding : 0px 50px; 
+}
+.logo {
+    font-size : 48px;
+}
+
+.nav-links{
+    display : flex;
+    gap : 15px;
+    font-size : 32px;
+}
+
+.hero {
+    display : flex;
+    height : 1042px;
+    width : 100%;
+    background : linear-gradient(white, rgb(96, 96, 96));
+    flex-direction : column;
+    justify-content : center;
+}
+
+.hero-title {
+    font-size : 180px;
+    text-transform : uppercase;
+    position : relative;
+    margin : -10px auto;
+    font-weight : 700;
+}
+
+.hero-description {
+    font-size : 48px;
+    font-weight : 700;
+    position : relative;
+    margin : 0px auto;
+}
+
+.tentang {
+    background-color : white;
+    padding : 50px;
+    margin : 0px 25px;
+}
+
+.tentang h2 {
+    font-size : 96px;
+    font-weight : 700;
+    margin : 0px 150px 80px 0px;
+}
+.tentang-content {
+    display : flex;
+    gap : 100px;
+}
+
+.card {
+    font-weight : 600;
+    line-height : 1.5;
+    font-size : 30px;
+}
